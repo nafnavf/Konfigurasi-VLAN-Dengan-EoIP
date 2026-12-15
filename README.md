@@ -20,7 +20,7 @@ Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-o
 
 ## 🗿Cara Menguji
 1. Buka PC dan Verifikasi:
-    * Tetapkan IP secara static
+    * Tetapkan IP secara DHCP
     * Ping ke sesama Vlan berhasil
 2. Buka Router lalu verifikasi:
     * Lihat flag konfigurasi di Interfaces>EoIP Tunnel
