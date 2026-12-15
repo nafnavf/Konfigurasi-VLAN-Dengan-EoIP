@@ -36,4 +36,5 @@ Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-o
 
   #
 
-  <img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/a78722e0-93c3-4208-80d3-eddd03d2c4cc" />
+  <img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/a78722e0-93c3-4208-80d3-eddd03d2c4cc" /> <img width="327" height="320" alt="image" src="https://github.com/user-attachments/assets/d8b7e8f7-2274-41a6-83e8-6945346ffa2b" />
+
