@@ -6,7 +6,9 @@ Proyek ini bertujuan menghubungkan dua jaringan LAN yang berada di gedung berbed
 Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-olah berada dalam satu jaringan lokal (Layer 2), tetapi komunikasi antarlokasinya tetap dilindungi enkripsi IPSec.
 
 ## 🎀Topologi
-<img width="982" height="567" alt="image" src="https://github.com/user-attachments/assets/1149adc1-1af7-4d6b-b5e9-291fe76fed57" />
+<img width="971" height="565" alt="image" src="https://github.com/user-attachments/assets/f7bdaa71-c19d-4eb9-b7ab-a01ee5f442c6" />
+
+
 
 
 ## 🥊Media dan Konfigurasi Yang Akan Digunakan
@@ -27,7 +29,7 @@ Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-o
   ## 🧶Catatan Konfigurasi
   | Perangkat | Fitur Utama |
   |-----------|--------------|
-  | Router | Terhubung ke internet dan EoIP Tunnel |
+  | Router | Terhubung ke internet dan EoIP Tunnel, IP menuju router utama |
   | IP PC | 192.168.10.1/29 (Vlan Cetho), 192.168.20.1/29 (Vlan Sastra) |
 
   #
