@@ -1,4 +1,4 @@
-# 🎈 Interkoneksi Jaringan Lintas Lokasi Menggunakan Protokol EoIP over IPSec Berbasis MikroTik RouterOS.🎈
+# 🎈 Interkoneksi Jaringan Lintas Lokasi Menggunakan Protokol EoIP Berbasis MikroTik RouterOS.🎈
 
 ## 🎨Ringkasan
 Proyek ini bertujuan menghubungkan dua jaringan LAN yang berada di gedung berbeda menggunakan MikroTik RouterOS dengan teknologi EoIP over IPSec.
