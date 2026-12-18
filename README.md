@@ -30,7 +30,7 @@ Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-o
   | Perangkat | Fitur Utama |
   |-----------|--------------|
   | Router | Terhubung ke internet dan EoIP Tunnel, IP menuju router utama |
-  | IP PC | 192.168.10.1/29 (Vlan Cetho), 192.168.20.1/29 (Vlan Sastra) |
+  | IP PC | 192.168.10.1/25 (jaringan 1), 192.168.20.1/25 (jaringan 2) |
 
   #
 
