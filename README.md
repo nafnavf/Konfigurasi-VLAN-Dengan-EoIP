@@ -6,7 +6,7 @@ Proyek ini bertujuan menghubungkan dua jaringan LAN yang berada di gedung berbed
 Inti dari proyek ini adalah membuat jaringan VLAN di dua lokasi berbeda seolah-olah berada dalam satu jaringan lokal (Layer 2), tetapi komunikasi antarlokasinya tetap dilindungi enkripsi IPSec.
 
 ## 🎀Topologi
-<img width="971" height="565" alt="image" src="https://github.com/user-attachments/assets/f7bdaa71-c19d-4eb9-b7ab-a01ee5f442c6" />
+<img width="947" height="477" alt="image" src="https://github.com/user-attachments/assets/570b418c-ab97-4f0a-83d9-3b8b3ec7e365" />
 
 
 
